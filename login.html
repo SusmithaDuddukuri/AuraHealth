@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | AuraHealth</title><link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/theme.css">
+<style>body{display:grid;place-items:center;min-height:100vh;padding:1rem}input{width:100%;box-sizing:border-box;margin:.4rem 0;padding:.7rem}.login-wrap button{width:100%;margin-top:.5rem}</style>
+<script src="js/auth.js"></script></head><body>
+<div class="login-wrap"><div class="login-art"><h2>🌿 AuraHealth</h2><p>Track your habits, mood and sleep in one calm place.</p></div>
+<form id="f">
+  <h1 id="title">Sign in</h1>
+  <input id="name" placeholder="Full name" hidden>
+  <input id="email" type="email" placeholder="Email" required>
+  <input id="password" type="password" placeholder="Password" required>
+  <p id="msg" role="alert"></p>
+  <button class="btn btn-primary" id="go">Sign in</button>
+  <button class="btn btn-secondary" type="button" id="swap">Create an account</button>
+  <p><small>Demo admin: admin@aura.test / admin123<br>Demo user: user@aura.test / user123</small></p>
+<p><small><a href="#" id="reset">Demo logins not working? Reset accounts</a></small></p>
+</form></div>
+<p id="broken" style="color:#b91c1c"></p>
+<script>if (!window.AuraAuth) document.getElementById("broken").textContent = "App files did not load. Extract the whole zip first, then open login.html from the extracted folder.";</script>
+<script>
+let signup = false;
+const $ = id => document.getElementById(id);
+if (location.hash === '#denied' && location.protocol === 'file:')
+  $('msg').textContent = 'If you just signed in and landed back here, your browser is not sharing the session between files. Close this and run start.bat (or: python -m http.server 8000).';
+if (AuraAuth.me) {
+  $('msg').innerHTML = 'You are already signed in. <a id="cont">Continue</a> or <a href="#" id="drop">sign out</a>';
+  $('cont').href = AuraAuth.home();
+  $('drop').onclick = e => { e.preventDefault(); AuraAuth.signOut(); };
+}
+$('swap').onclick = () => {
+  signup = !signup; $('name').hidden = !signup; $('msg').textContent = '';
+  $('title').textContent = $('go').textContent = signup ? 'Sign up' : 'Sign in';
+  $('swap').textContent = signup ? 'I already have an account' : 'Create an account';
+};
+$('reset').onclick = e => {
+  e.preventDefault();
+  localStorage.removeItem('aura_users'); localStorage.removeItem('aura_session');
+  location.href = 'login.html';
+};
+$('f').onsubmit = e => {
+  e.preventDefault();
+  try {
+    const err = signup ? AuraAuth.add($('name').value, $('email').value, $('password').value, 'user') : '';
+    $('msg').textContent = err || AuraAuth.signIn($('email').value.trim(), $('password').value);
+  } catch (x) {
+    $('msg').textContent = 'Sign in failed: ' + x.message + '. Allow site data for this page, then retry.';
+  }
+};
+</script></body></html>
