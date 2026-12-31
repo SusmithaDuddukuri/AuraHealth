@@ -1,0 +1,17 @@
+﻿{
+    "id":  "guided-meditation-library",
+    "name":  "Add guided meditation library",
+    "description":  "Organize meditation sessions by duration and practice category.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
