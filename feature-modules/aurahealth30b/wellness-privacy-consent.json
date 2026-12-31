@@ -1,0 +1,17 @@
+﻿{
+    "id":  "wellness-privacy-consent",
+    "name":  "Add wellness privacy consent",
+    "description":  "Maintain consent preferences and their update history.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
