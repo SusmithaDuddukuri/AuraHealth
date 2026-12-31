@@ -1,0 +1,17 @@
+﻿{
+    "id":  "fitness-progress-milestones",
+    "name":  "Add fitness progress milestones",
+    "description":  "Define and track milestones within personal fitness goals.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
