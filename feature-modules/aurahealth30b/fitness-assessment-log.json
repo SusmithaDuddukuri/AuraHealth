@@ -1,0 +1,17 @@
+﻿{
+    "id":  "fitness-assessment-log",
+    "name":  "Add fitness assessment log",
+    "description":  "Maintain fitness assessment records and progress observations.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
