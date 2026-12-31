@@ -1,0 +1,17 @@
+﻿{
+    "id":  "wellness-achievement-gallery",
+    "name":  "Add wellness achievement gallery",
+    "description":  "Organize earned milestones and personal wellness achievements.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
