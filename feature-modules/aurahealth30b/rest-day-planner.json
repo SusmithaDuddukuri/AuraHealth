@@ -1,0 +1,17 @@
+﻿{
+    "id":  "rest-day-planner",
+    "name":  "Add rest day planner",
+    "description":  "Schedule rest days within weekly wellness and fitness plans.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
