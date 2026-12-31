@@ -1,0 +1,17 @@
+﻿{
+    "id":  "wellness-program-calendar",
+    "name":  "Add wellness program calendar",
+    "description":  "Schedule wellness program activities and participation dates.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
