@@ -1,0 +1,17 @@
+﻿{
+    "id":  "sleep-environment-journal",
+    "name":  "Add sleep environment journal",
+    "description":  "Record environmental observations associated with sleep routines.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
