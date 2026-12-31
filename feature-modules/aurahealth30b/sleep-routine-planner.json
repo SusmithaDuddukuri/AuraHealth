@@ -1,0 +1,17 @@
+﻿{
+    "id":  "sleep-routine-planner",
+    "name":  "Add sleep routine planner",
+    "description":  "Create consistent sleep routines and track planned habits.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
