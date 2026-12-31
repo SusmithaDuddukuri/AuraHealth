@@ -1,0 +1,17 @@
+﻿{
+    "id":  "wellness-monthly-review",
+    "name":  "Add wellness monthly review",
+    "description":  "Summarize monthly wellness activities, goals and progress.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
