@@ -1,0 +1,17 @@
+﻿{
+    "id":  "exercise-form-checklist",
+    "name":  "Add exercise form checklist",
+    "description":  "Maintain exercise technique reminders and self-review checklists.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
