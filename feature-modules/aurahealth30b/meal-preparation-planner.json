@@ -1,0 +1,17 @@
+﻿{
+    "id":  "meal-preparation-planner",
+    "name":  "Add meal preparation planner",
+    "description":  "Organize meal preparation schedules and planned ingredients.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
