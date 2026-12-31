@@ -1,0 +1,17 @@
+﻿{
+    "id":  "food-intake-history",
+    "name":  "Add food intake history",
+    "description":  "Maintain food intake entries and historical meal records.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
