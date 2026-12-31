@@ -1,0 +1,17 @@
+﻿{
+    "id":  "health-metric-history",
+    "name":  "Add health metric history",
+    "description":  "Maintain historical records of personal wellness measurements.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
