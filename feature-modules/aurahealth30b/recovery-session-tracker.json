@@ -1,0 +1,17 @@
+﻿{
+    "id":  "recovery-session-tracker",
+    "name":  "Add recovery session tracker",
+    "description":  "Track recovery activities and session completion.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
