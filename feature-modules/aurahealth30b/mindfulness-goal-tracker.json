@@ -1,0 +1,17 @@
+﻿{
+    "id":  "mindfulness-goal-tracker",
+    "name":  "Add mindfulness goal tracker",
+    "description":  "Define mindfulness goals and record session progress.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
