@@ -1,0 +1,17 @@
+﻿{
+    "id":  "nutrition-goal-tracker",
+    "name":  "Add nutrition goal tracker",
+    "description":  "Track nutrition-related goals and progress observations.",
+    "application":  "AuraHealth",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "category",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
